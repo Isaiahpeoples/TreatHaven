@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treat Haven || Register</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./fontawesome-free-6.6.0-web/css/all.min.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="page-soft">
+    <div id="site-header"></div>
+    <main>
+      <section class="auth-card">
+        <h1>Create an account</h1>
+        <p class="demo-note">
+          This demo stores your name, email, and password in this browser. It is not a real account system.
+        </p>
+        <form id="register-form">
+          <label>
+            Name
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required minlength="6" autocomplete="new-password" />
+          </label>
+          <label>
+            Confirm password
+            <input type="password" name="confirm" required minlength="6" autocomplete="new-password" />
+          </label>
+          <p id="auth-message" class="form-message is-error"></p>
+          <button class="btn" type="submit">Create account</button>
+        </form>
+        <p class="text">Already baking with us? <a href="login.html">Login</a></p>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./js/auth-page.js"></script>
+  </body>
+</html>

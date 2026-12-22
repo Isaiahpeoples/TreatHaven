@@ -3,200 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>"Treat Haven" || Services</title>
-    <!-- favicon -->
+    <title>Treat Haven || Services</title>
     <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
-    <!-- font-awesome -->
-    <link
-      rel="stylesheet"
-      href="./fontawesome-free-6.6.0-web/css/all.min.css"
-    />
-    <!-- custom css -->
+    <link rel="stylesheet" href="./fontawesome-free-6.6.0-web/css/all.min.css" />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body>
-    <!-- navbar -->
-    <!-- nav button -->
-    <span class="nav-btn" id="nav-btn">
-      <i class="fas fa-bars"></i>
-    </span>
-    <nav class="navbar" id="navbar">
-      <div class="navbar-header">
-        <span class="nav-close" id="nav-close">
-          <i class="fas fa-times"></i>
-        </span>
-      </div>
-        <img src="./images/logo.svg" class="logo" alt="company logo treat haven" />
-      <ul class="nav-items">
-        <li><a href="index.html" class="nav-link">home</a></li>
-        <li><a href="inventory.html" class="nav-link">products</a></li>
-        <li><a href="services.html" class="nav-link">services</a></li>
-        <li><a href="about us.html" class="nav-link">about us</a></li>
-      </ul>
-      <!-- social media -->
-      <ul class="socials">
-        <li>
-          <a href="https://www.facebook.com">
-            <i class="fab fa-facebook"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.twitter.com">
-            <i class="fab fa-twitter"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.instagram.com">
-            <i class="fab fa-instagram"></i>
-          </a>
-        </li>
-        <li>
-          <a href="login.html">
-            <i class="fa-regular fa-circle-user"></i>
-          </a>
-        </li>
-      </ul>
-    </nav>
+  <body class="page-soft">
+    <div id="site-header"></div>
     <div class="fill">
       <section>
         <div class="section-center clearfix">
-          <!-- start of title -->
           <div class="services-title">
             <h2>services</h2>
             <div class="title-underline"></div>
           </div>
-          <!-- end of title -->
-          <!-- start of faq section-->
           <div class="faq-container">
-            <!-- start of single faq card -->
             <div class="faq active">
-              <h3 class="faq-title">
-                Business hours
-              </h3>
+              <h3 class="faq-title">Business hours</h3>
               <p class="faq-text">
-                Our bakery is open daily from Monday to Saturday, 8 AM to 6 PM. Whether you’re grabbing a morning coffee and croissant or picking up a custom cake for a special occasion, we’re here to meet your needs. For holidays or special events, please check our website for any changes to our regular hours.
+                The bakery is open Monday to Saturday, 8 AM to 6 PM. Sunday the ovens are off. Holiday hours are posted at the counter and on this page when they change.
               </p>
-              <button class="faq-toggle">
+              <button class="faq-toggle" type="button" aria-label="Toggle business hours">
                 <i class="fas fa-chevron-down"></i>
                 <i class="fas fa-times"></i>
               </button>
             </div>
-            <!-- end of single of faq card-->
-             <!-- start of single faq card -->
             <div class="faq">
-        <h3 class="faq-title">
-          Ordering Online</h3>
-        <p class="faq-text">
-          To order items online for pick-up, start by logging into your account on our website or app. Search for the products you want and select the option for in-store or curbside pick-up. Choose your preferred location and time slot, if available. Add items to your cart, review your selections, and proceed to checkout. Enter your contact information and payment details, then confirm your order. You’ll receive a confirmation with pick-up instructions and can collect your items at the chosen time.
-        </p>
-        <button class="faq-toggle">
-          <i class="fas fa-chevron-down"></i>
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <!-- end of single of faq card-->
-       <!-- start of single faq card -->
-      <div class="faq">
-        <h3 class="faq-title">
-          Custom Designs
-        </h3>
-        <p class="faq-text">
-          To pick different designs please log into your account first. Then navigate to the "Customization" or "Design Your Treats" section. Browse through available design categories or use filters to refine your choices. Select a style, and then customize details like colors, themes, and decorations using the interactive tools provided. Review your design options, and if needed, upload any custom images or text. Once satisfied, add your creation to the cart, choose pick-up and proceed to checkout.
-        </p>
-        <button class="faq-toggle">
-          <i class="fas fa-chevron-down"></i>
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <!-- end of single of faq card-->
-       <!-- start of single faq card -->
-      <div class="faq">
-        <h3 class="faq-title">
-          events & catering
-        </h3>
-        <p class="faq-text">
-          We do offer catering services to our customers! Start by visiting our website and logging into you account. Once logged in try navigating to the "Catering" section. Browse through the menu options, including cakes, pastries, and specialty items. Select the desired items and specify quantities, then choose a delivery date and time. Fill out any customization requests and provide event details. Complete the order by entering your contact and payment information. We will confirm your order and ensure everything is prepared and delivered to meet your event needs.
-        </p>
-        <button class="faq-toggle">
-          <i class="fas fa-chevron-down"></i>
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <!-- end of single of faq card-->
-       <!-- start of single faq card -->
-      <div class="faq">
-        <h3 class="faq-title">
-          The Treat Haven App is here!
-        </h3>
-        <p class="faq-text">
-          Would you like to have access to delicious treats at the tip of your fingers? We have an app now! You can download and install it from your app store. Open the app and create an account or log in. Browse through the menu, featuring cakes, pastries, and other treats, and select items you wish to order. Customize your selections as needed and choose a delivery or pick-up option. Review your cart, enter payment details, and confirm your order. The app will provide updates on your order status and we will be sure to keep your treats fresh until you get arrive.&NewLine; <span style="color: blue; cursor: pointer;">Click here to get the app!</span>
-        </p>
-        <button class="faq-toggle">
-          <i class="fas fa-chevron-down"></i>
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <!-- end of single of faq card-->
-    </div>
+              <h3 class="faq-title">Ordering online</h3>
+              <p class="faq-text">
+                Browse the product case, open a treat, and add it to your cart. Checkout is a test flow: card 4242 4242 4242 4242 is approved, and code SWEET10 takes 10% off. Pickup is free. Delivery is $5, or free over $40.
+                <a href="inventory.html">Start an order</a>.
+              </p>
+              <button class="faq-toggle" type="button" aria-label="Toggle ordering online">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+            <div class="faq">
+              <h3 class="faq-title">Custom designs</h3>
+              <p class="faq-text">
+                Add a short note on any product for frosting color or a cake message. For a fully designed cake, tell us the date, colors, and wording on the catering form.
+                <a href="catering.html">Plan a custom cake</a>.
+              </p>
+              <button class="faq-toggle" type="button" aria-label="Toggle custom designs">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+            <div class="faq">
+              <h3 class="faq-title">Events and catering</h3>
+              <p class="faq-text">
+                We cater dessert tables, office boxes, and celebration cakes. Share the guest count and date and we will reply with what the kitchen can bake.
+                <a href="catering.html">Request catering</a>.
+              </p>
+              <button class="faq-toggle" type="button" aria-label="Toggle events and catering">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+            <div class="faq">
+              <h3 class="faq-title">Accounts</h3>
+              <p class="faq-text">
+                Login keeps your test orders on this device. Try demo@treathaven.com with password treats123, or register a new demo account.
+                <a href="login.html">Login</a>.
+              </p>
+              <button class="faq-toggle" type="button" aria-label="Toggle accounts">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+          </div>
         </div>
+      </section>
     </div>
-    <!-- end of faq section-->
-    <!-- footer -->
-    <footer class="footer">
-      <div class="section-center">
-        <ul class="footer-links">
-    <!-- single link -->
-    <li>
-      <a href="index.html" class="footer-link">home</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="inventory.html" class="footer-link">products</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="services.html" class="footer-link">services</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="about us.html" class="footer-link">about us</a>
-    </li>
-      <!-- end of single link -->
-   </ul>
-   <!-- end of footer links -->
-        <div class="social-icons">
-          <!-- social icon -->
-          <a href="https://www.facebook.com" class="social-icon">
-            <i class="fab fa-facebook"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="https://www.twitter.com" class="social-icon">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="https://www.instagram.com" class="social-icon">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="login.html" class="social-icon">
-            <i class="fa-regular fa-circle-user"></i>
-          </a>
-          <!-- end of social icon -->
-        </div>
-        <h4 class="footer-text">
-          &copy;<span id="date"></span>
-          <span class="company">treat haven</span>
-          all rights reserved
-        </h4>
-      </div>
-    </footer>
-    <script src="app.js"></script>
+    <div id="site-footer"></div>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./app.js"></script>
   </body>
 </html>

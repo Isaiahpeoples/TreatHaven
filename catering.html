@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treat Haven || Catering</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./fontawesome-free-6.6.0-web/css/all.min.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="page-soft">
+    <div id="site-header"></div>
+    <main class="contact-layout">
+      <form class="stack-card inquiry-form" data-inquiry>
+        <p class="eyebrow">Custom cakes &amp; events</p>
+        <h1>Tell us about the celebration</h1>
+        <p>Share the date, guest count, and the look you want. Everyday treats can still be ordered from the shop.</p>
+        <label>Name<input name="name" required autocomplete="name" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" /></label>
+        <div class="field-grid">
+          <label>Event date<input name="event_date" type="date" required /></label>
+          <label>Guest count<input name="guests" type="number" min="1" required /></label>
+        </div>
+        <label>
+          What do you need?
+          <select name="request_type">
+            <option>Custom cake</option>
+            <option>Dessert table</option>
+            <option>Office or event catering</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label>Details<textarea name="message" rows="5" required placeholder="Flavors, colors, wording, and where we should deliver or hold it for pickup"></textarea></label>
+        <input type="hidden" name="topic" value="Catering request" />
+        <button class="btn" type="submit">Request a quote</button>
+        <p id="inquiry-message" class="form-message" hidden></p>
+      </form>
+      <aside class="summary-card">
+        <h2>Good to know</h2>
+        <p>Custom cakes need at least 4 days. Same-week requests depend on the oven schedule.</p>
+        <p>Slices, cupcakes, and donuts from the case can be ordered online for next-day pickup.</p>
+        <a class="btn" href="inventory.html">Order from the case</a>
+      </aside>
+    </main>
+    <div id="site-footer"></div>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./js/inquiry.js"></script>
+  </body>
+</html>

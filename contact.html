@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treat Haven || Contact</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./fontawesome-free-6.6.0-web/css/all.min.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="page-soft">
+    <div id="site-header"></div>
+    <main class="contact-layout">
+      <form class="stack-card inquiry-form" data-inquiry>
+        <h1>Contact us</h1>
+        <p>Questions about an order, the case, or a visit? Send a note and the bakery will write back.</p>
+        <label>Name<input name="name" required autocomplete="name" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" /></label>
+        <label>
+          Topic
+          <select name="topic">
+            <option>General question</option>
+            <option>Order help</option>
+            <option>Allergies</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p id="inquiry-message" class="form-message" hidden></p>
+      </form>
+      <aside class="summary-card visit-card">
+        <h2>Bakery counter</h2>
+        <p>631 S Rivercrest Ave<br />Los Angeles, CA 90048</p>
+        <p>Monday–Saturday, 8 AM – 6 PM</p>
+        <p><a href="tel:+13235550184">(323) 555-0184</a></p>
+        <p><a href="mailto:treathaven@outlook.com">treathaven@outlook.com</a></p>
+        <p>For cakes and events, use the <a href="catering.html">catering form</a>.</p>
+      </aside>
+    </main>
+    <div id="site-footer"></div>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./js/inquiry.js"></script>
+  </body>
+</html>

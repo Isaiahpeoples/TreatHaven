@@ -16,48 +16,7 @@
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <!-- navbar -->
-    <!-- nav button -->
-    <span class="nav-btn" id="nav-btn">
-      <i class="fas fa-bars"></i>
-    </span>
-    <nav class="navbar" id="navbar">
-      <div class="navbar-header">
-        <span class="nav-close" id="nav-close">
-          <i class="fas fa-times"></i>
-        </span>
-      </div>
-      <img src="./images/logo.svg" class="logo" alt="compnay logo treat haven"/>
-      <ul class="nav-items">
-        <li><a href="index.html" class="nav-link">home</a></li>
-        <li><a href="inventory.html" class="nav-link">products</a></li>
-        <li><a href="services.html" class="nav-link">services</a></li>
-        <li><a href="about us.html" class="nav-link">about us</a></li>
-      </ul>
-      <!-- social media -->
-      <ul class="socials">
-        <li>
-          <a href="https://www.facebook.com">
-            <i class="fab fa-facebook"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.twitter.com">
-            <i class="fab fa-twitter"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.instagram.com">
-            <i class="fab fa-instagram"></i>
-          </a>
-        </li>
-        <li>
-          <a href="login.html">
-            <i class="fa-regular fa-circle-user"></i>
-          </a>
-        </li>
-      </ul>
-    </nav>
+    <div id="site-header"></div>
     <!-- header -->
     <header class="header">
       <div class="banner">
@@ -151,7 +110,7 @@
           <p class="about-text">
             Visit us today for irresistible treats that will brighten your day!
           </p>
-          <a href="about us.html" class="about-btn btn">learn more</a>
+          <a href="about.html" class="about-btn btn">learn more</a>
         </article>
       </div>
     </section>
@@ -177,37 +136,37 @@
         <!-- products inventory -->
         <article class="products-inventory clearfix">
           <!-- single product -->
-          <div class="product">
+          <a class="product" href="product.html?id=strawberry-filling-cake">
             <img
               src="./images/product-1.jpg"
               alt="strawberry filling cake"
               class="product-img"
             />
             <h4 class="product-title">strawberry filling cake</h4>
-            <h4 class="product-price">$3.99</h4>
-          </div>
+            <h4 class="product-price">$3.99 per slice</h4>
+          </a>
           <!-- end of single product -->
           <!-- single product -->
-          <div class="product">
+          <a class="product" href="product.html?id=chocolate-iced-donut">
             <img
               src="./images/product-2.jpeg"
               alt="chocolate iced donut"
               class="product-img"
             />
             <h4 class="product-title">chocolate iced donut</h4>
-            <h4 class="product-price">$1.75</h4>
-          </div>
+            <h4 class="product-price">$1.75 each</h4>
+          </a>
           <!-- end of single product -->
           <!-- single product -->
-          <div class="product">
+          <a class="product" href="product.html?id=chocolate-chip-cookies">
             <img
               src="./images/product-3.jpg"
               alt="chocolate chip cookies"
               class="product-img"
             />
             <h4 class="product-title">chocolate chip cookies</h4>
-            <h4 class="product-price">.75&#162; each</h4>
-          </div>
+            <h4 class="product-price">$0.75 each</h4>
+          </a>
           <!-- end of single product -->
         </article>
       </div>
@@ -245,7 +204,7 @@
               treats. Enjoy fresh, handcrafted cakes, cupcakes, and more
               delivered to your door, bringing sweetness right to you.
             </p>
-            <a href="services.html" class="btn service-btn">read more</a>
+            <a href="inventory.html" class="btn service-btn">order now</a>
           </div>
         </article>
         <!-- end of single card -->
@@ -272,7 +231,7 @@
               and treats, ensuring each creation is beautifully tailored to your
               vision and occasion, making every celebration memorable.
             </p>
-            <a href="services.html" class="btn service-btn">read more</a>
+            <a href="catering.html" class="btn service-btn">plan a cake</a>
           </div>
         </article>
         <!-- end of single card -->
@@ -299,7 +258,7 @@
               baked goods, from elegant cakes to delightful cupcakes, ensuring
               every event is beautifully catered with our sweet creations.
             </p>
-            <a href="services.html" class="btn service-btn">read more</a>
+            <a href="catering.html" class="btn service-btn">request catering</a>
           </div>
         </article>
         <!-- end of single card -->
@@ -344,7 +303,9 @@
               </span>
               telephone
             </h4>
-            <h4 class="contact-text">+1 123 456 789</h4>
+            <h4 class="contact-text">
+              <a href="tel:+13235550184">(323) 555-0184</a>
+            </h4>
           </div>
           <!-- end of contact item -->
         </article>
@@ -358,17 +319,22 @@
                 type="text"
                 placeholder="name"
                 class="form-control"
-                name="name"/>
+                name="name"
+                required
+                autocomplete="name"/>
               <input
                 type="email"
                 placeholder="email"
                 class="form-control"
-                name="email"/>
+                name="email"
+                required
+                autocomplete="email"/>
               <textarea
                 name="message"
                 placeholder="message"
                 class="form-control"
-                rows="5"></textarea>
+                rows="5"
+                required></textarea>
             </div>
             <!-- button -->
             <button type="submit" class="submit-btn btn">submit here</button>
@@ -377,61 +343,10 @@
       </div>
     </section>
     <!-- end of contact form -->
-    <!-- footer -->
-    <footer class="footer">
-      <div class="section-center">
-        <ul class="footer-links">
-    <!-- single link -->
-    <li>
-      <a href="index.html" class="footer-link">home</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="inventory.html" class="footer-link">products</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="services.html" class="footer-link">services</a>
-    </li>
-      <!-- end of single link -->
-    <!-- single link -->
-    <li>
-      <a href="about us.html" class="footer-link">about us</a>
-    </li>
-      <!-- end of single link -->
-   </ul>
-   <!-- end of footer links -->
-        <div class="social-icons">
-          <!-- social icon -->
-          <a href="https://www.facebook.com" class="social-icon">
-            <i class="fab fa-facebook"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="https://www.twitter.com" class="social-icon">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="https://www.instagram.com" class="social-icon">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <!-- end of social icon -->
-          <!-- social icon -->
-          <a href="login.html" class="social-icon">
-            <i class="fa-regular fa-circle-user"></i>
-          </a>
-          <!-- end of social icon -->
-        </div>
-        <h4 class="footer-text">
-          &copy;<span id="date"></span>
-          <span class="company">treat haven</span>
-          all rights reserved
-        </h4>
-      </div>
-    </footer>
+    <div id="site-footer"></div>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

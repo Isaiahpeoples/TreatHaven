@@ -28,7 +28,7 @@ Treat Haven is a Los Angeles bakery site built with vanilla HTML, CSS, and JavaS
 ## 📸 Project Screenshot
 
 <div align="center">
-<img src="https://online-project-images.s3.us-east-2.amazonaws.com/treathaven/Treat+Haven-1.png"  height="85%" width="85%" alt="Treat Haven homepage"/>
+<img src="https://online-project-images.s3.us-east-2.amazonaws.com/treathaven/treathaven.png"  height="85%" width="85%" alt="Treat Haven homepage"/>
 </div>
 
 <p align="center">
